@@ -21,7 +21,7 @@ items:
 
   - id: llmo-ai-search-optimization
     date: 2026-02-20
-    title: "なぜあなたのサイトはChatGPTに無視されるのか"
+    title: "LLMO実践ガイド"
     description: "Google SEO だけでは ChatGPT / Perplexity に届かない。"
     image: https://kenimoto.dev/images/books/llmo.png
     link: https://kenimoto.dev/ja/books/llmo-ai-search-optimization/
