@@ -9,10 +9,11 @@ Visual reference: the zigzag layout follows a classic corporate product
 history timeline — a central vertical axis, items alternating left/right,
 big year labels, and circular product photos.
 
-[![historymap zigzag timeline — live demo](docs/screenshot-zigzag.png)](https://kenimoto.dev/products/historymap/)
+[![historymap zigzag timeline — live demo](docs/screenshot-zigzag.png)](https://kenimoto.dev/products/historymap/demo/)
 
-*Live demo: <https://kenimoto.dev/products/historymap/> (the author's tech-book
-publishing history, generated from [`data.yaml`](data.yaml))*
+*Live demo: <https://kenimoto.dev/products/historymap/demo/> (the author's tech-book
+publishing history, generated from [`data.yaml`](data.yaml)) · Project page:
+<https://kenimoto.dev/products/historymap/>*
 
 ## Scope
 
@@ -181,7 +182,7 @@ historymap/
 ### About `worker/` (kenimoto.dev deployment only)
 
 `worker/` and the `main` / `assets.binding` entries in `wrangler.jsonc` are glue for
-the author's deployment at `kenimoto.dev/products/historymap/`: the Worker injects a
+the author's deployment at `kenimoto.dev/products/historymap/demo/`: the Worker injects a
 site-wide support/analytics overlay script into served HTML. It is **host-gated** —
 injection only runs when the request hostname is exactly `kenimoto.dev`, so a fork
 deployed anywhere else serves plain static files with no injection and no external
