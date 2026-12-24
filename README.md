@@ -13,7 +13,7 @@ big year labels, and circular product photos.
 
 *Live demo: <https://kenimoto.dev/products/historymap/demo/> (the author's tech-book
 publishing history, generated from [`data.yaml`](data.yaml)) · Project page:
-<https://kenimoto.dev/products/historymap/>*
+<https://kenimoto.dev/products/historymap/?utm_source=github&utm_medium=readme&utm_campaign=historymap>*
 
 ## Scope
 
